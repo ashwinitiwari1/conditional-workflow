@@ -23,5 +23,5 @@ jobs:
          run: echo "Running tests on feature branch... "
 
        - name: feature branch 
-         run: echo "running on feature branch!!!"
+         run: echo "running on feature branch!!! and OK "
 
